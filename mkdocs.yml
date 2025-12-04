@@ -1,0 +1,47 @@
+site_name: Monitoramento de Ônibus SEMOB
+site_description: Documentação técnica do sistema de rastreamento e histórico de ônibus.
+site_author: Equipe de Desenvolvimento
+repo_url: https://github.com/SEU_USUARIO/SEU_REPOSITORIO
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: pt-BR
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Mudar para modo escuro
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Início: index.md
+  - Arquitetura:
+    - Visão Geral: arquitetura/visao_geral.md
+    - Banco de Dados: arquitetura/banco_dados.md
+  - Lógica de Negócio:
+    - Máquina de Estados: logica/estados.md
+    - Geofencing: logica/geolocalizacao.md
+    - Persistência (CSV): logica/persistencia.md
+  - API Reference: api_endpoints.md
+  - Guia de Instalação: instalacao.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets

@@ -1,0 +1,30 @@
+# --- Arquivos de Configuração e Segredos (CRÍTICO) ---
+.env
+.env.local
+config_local.py
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.manifest
+*.spec
+
+# --- Ambientes Virtuais ---
+venv/
+env/
+.venv/
+
+# --- IDEs e Editores ---
+.vscode/
+.idea/
+*.swp
+
+# --- Logs e Dados Locais ---
+*.log
+output/
+logs/
+
+# --- Sistema Operacional ---
+.DS_Store
+Thumbs.db
